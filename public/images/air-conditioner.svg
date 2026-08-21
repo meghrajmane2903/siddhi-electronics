@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="wallBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="acBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="blueShirt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="blueCap" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e40af"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="15" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <!-- Clean Room Wall Background -->
+  <rect width="800" height="500" fill="url(#wallBg)"/>
+  <line x1="0" y1="50" x2="800" y2="50" stroke="#e2e8f0" stroke-width="2"/>
+
+  <!-- Wall Mounted Split AC Unit with Open Filter Lid (Right Side) -->
+  <g filter="url(#shadow)" transform="translate(320, 40)">
+    <!-- AC Main Shell -->
+    <rect x="0" y="40" width="440" height="170" rx="20" fill="url(#acBody)" stroke="#cbd5e1" stroke-width="2"/>
+    
+    <!-- Inner Black Filter Grille Chamber -->
+    <rect x="30" y="80" width="370" height="75" rx="8" fill="#1e293b"/>
+    <!-- Filter Mesh Lines -->
+    <line x1="30" y1="100" x2="400" y2="100" stroke="#475569" stroke-width="2"/>
+    <line x1="30" y1="120" x2="400" y2="120" stroke="#475569" stroke-width="2"/>
+    <line x1="30" y1="140" x2="400" y2="140" stroke="#475569" stroke-width="2"/>
+    <line x1="120" y1="80" x2="120" y2="155" stroke="#334155" stroke-width="2"/>
+    <line x1="210" y1="80" x2="210" y2="155" stroke="#334155" stroke-width="2"/>
+    <line x1="300" y1="80" x2="300" y2="155" stroke="#334155" stroke-width="2"/>
+
+    <!-- Open Top Front Lid Cover (Angled Open Position) -->
+    <path d="M 0,40 L 440,40 L 420,5 Q 220,-15 20,5 Z" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+    <path d="M 10,40 L 430,40 L 415,20 L 25,20 Z" fill="#f8fafc"/>
+
+    <!-- Lower Air Louver / Flap -->
+    <rect x="20" y="185" width="400" height="15" rx="4" fill="#e2e8f0"/>
+
+    <!-- Power & Mode Indicator LEDs -->
+    <circle cx="410" cy="165" r="4" fill="#10b981"/>
+    <circle cx="422" cy="165" r="4" fill="#38bdf8"/>
+  </g>
+
+  <!-- Technician in Blue Polo Shirt & Cap (Left Side - Side Profile) -->
+  <g id="technician" transform="translate(40, 60)">
+    
+    <!-- Torso / Blue Polo Shirt -->
+    <path d="M 60,340 Q 150,220 220,320 L 260,440 L 40,440 Z" fill="url(#blueShirt)"/>
+    <!-- Polo Collar -->
+    <path d="M 155,225 L 180,250 L 140,260 Z" fill="#1d4ed8"/>
+    <!-- Sleeve -->
+    <path d="M 120,230 Q 170,220 200,280 L 150,300 Z" fill="url(#blueShirt)"/>
+
+    <!-- Neck -->
+    <path d="M 140,180 L 180,180 L 175,230 L 145,225 Z" fill="#e59866"/>
+
+    <!-- Head Side Profile -->
+    <ellipse cx="160" cy="140" rx="35" ry="40" fill="#e59866"/>
+    <!-- Ear -->
+    <ellipse cx="145" cy="145" rx="8" ry="12" fill="#d35400" opacity="0.3"/>
+    
+    <!-- Blue Baseball Cap (Worn Backwards/Sideways) -->
+    <path d="M 120,135 Q 165,80 215,120 Q 235,130 250,132 L 210,145 Q 160,135 120,135 Z" fill="url(#blueCap)"/>
+    <ellipse cx="165" cy="120" rx="42" ry="28" fill="url(#blueCap)"/>
+    <!-- Cap Visor Peak -->
+    <path d="M 205,125 Q 255,120 270,135 L 210,145 Z" fill="#1e40af"/>
+
+    <!-- Left Arm & Hand Reaching Up to Open AC Lid -->
+    <path d="M 170,250 L 270,120 L 300,135 L 200,280 Z" fill="url(#blueShirt)"/>
+    <!-- Forearm / Skin -->
+    <path d="M 270,120 L 330,60 L 350,75 L 290,135 Z" fill="#e59866"/>
+    <!-- Hand Holding Lid -->
+    <ellipse cx="340" cy="60" rx="14" ry="10" fill="#e59866"/>
+
+    <!-- Right Arm & Hand Reaching Up to Filter -->
+    <path d="M 190,260 L 360,130 L 385,148 L 210,290 Z" fill="url(#blueShirt)"/>
+    <path d="M 360,130 L 440,75 L 455,90 L 380,145 Z" fill="#e59866"/>
+    <!-- Right Hand -->
+    <ellipse cx="450" cy="75" rx="14" ry="10" fill="#e59866"/>
+
+  </g>
+</svg>

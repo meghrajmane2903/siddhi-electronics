@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="mixerBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="jarSteel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#0f172a" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+
+  <!-- Mixer Grinder Unit -->
+  <g filter="url(#sh)" transform="translate(260, 60)">
+    <!-- Base Motor Unit Base -->
+    <path d="M 40,240 L 240,240 L 260,460 L 20,460 Z" fill="url(#mixerBody)" stroke="#cbd5e1" stroke-width="2"/>
+
+    <!-- Rotary Speed Control Switch Knob -->
+    <circle cx="140" cy="380" r="28" fill="#475569"/>
+    <circle cx="140" cy="380" r="22" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+    <line x1="140" y1="380" x2="140" y2="362" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Speed Markings (OFF - 1 - 2 - 3 - PULSE) -->
+    <circle cx="140" cy="340" r="3" fill="#ef4444"/>
+    <circle cx="170" cy="360" r="3" fill="#64748b"/>
+    <circle cx="180" cy="380" r="3" fill="#64748b"/>
+    <circle cx="170" cy="400" r="3" fill="#64748b"/>
+    <circle cx="110" cy="360" r="3" fill="#2563eb"/>
+
+    <!-- Stainless Steel Jar Mounted on Top -->
+    <path d="M 60,60 L 220,60 L 200,230 L 80,230 Z" fill="url(#jarSteel)" stroke="#94a3b8" stroke-width="2"/>
+    
+    <!-- Transparent Lid Cover -->
+    <path d="M 50,60 L 230,60 Q 140,20 50,60 Z" fill="#0284c7" opacity="0.4" stroke="#38bdf8"/>
+    <!-- Lid Knob -->
+    <rect x="125" y="15" width="30" height="20" rx="6" fill="#334155"/>
+
+    <!-- Jar Handle -->
+    <path d="M 215,80 C 270,80 270,210 195,210" fill="none" stroke="#334155" stroke-width="14" stroke-linecap="round"/>
+
+    <!-- Bottom Non-Slip Feet -->
+    <rect x="30" y="460" width="30" height="12" rx="4" fill="#0f172a"/>
+    <rect x="220" y="460" width="30" height="12" rx="4" fill="#0f172a"/>
+  </g>
+</svg>

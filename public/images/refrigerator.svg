@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="fridgeMetal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="30%" stop-color="#f8fafc"/>
+      <stop offset="70%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="dispenser" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#0f172a" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+
+  <!-- Modern Side-by-Side Refrigerator -->
+  <g filter="url(#sh)" transform="translate(250, 40)">
+    <!-- Main Body Shell -->
+    <rect x="0" y="0" width="300" height="500" rx="20" fill="url(#fridgeMetal)" stroke="#64748b" stroke-width="2"/>
+
+    <!-- Left Door (Freezer) -->
+    <rect x="8" y="10" width="138" height="480" rx="10" fill="url(#fridgeMetal)" stroke="#94a3b8" stroke-width="1.5"/>
+    
+    <!-- Right Door (Fridge) -->
+    <rect x="154" y="10" width="138" height="480" rx="10" fill="url(#fridgeMetal)" stroke="#94a3b8" stroke-width="1.5"/>
+
+    <!-- Vertical Handles -->
+    <rect x="134" y="160" width="8" height="180" rx="4" fill="#64748b"/>
+    <rect x="158" y="160" width="8" height="180" rx="4" fill="#64748b"/>
+
+    <!-- Water/Ice Dispenser Panel on Left Door -->
+    <rect x="24" y="100" width="90" height="130" rx="10" fill="url(#dispenser)"/>
+    <rect x="34" y="115" width="70" height="24" rx="4" fill="#0f172a"/>
+    <text x="69" y="131" fill="#38bdf8" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle">3°C | -18°C</text>
+    <!-- Dispenser Niche -->
+    <rect x="34" y="150" width="70" height="65" rx="6" fill="#1e293b"/>
+    <circle cx="69" cy="160" r="3" fill="#38bdf8"/>
+
+    <!-- Brand Emblem -->
+    <rect x="180" y="30" width="80" height="10" rx="3" fill="#94a3b8"/>
+  </g>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="roBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#0f172a" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+
+  <!-- Wall Mounted RO Water Purifier -->
+  <g filter="url(#sh)" transform="translate(240, 50)">
+    <!-- Main Casing -->
+    <rect x="0" y="0" width="320" height="460" rx="30" fill="url(#roBody)" stroke="#cbd5e1" stroke-width="2"/>
+
+    <!-- Transparent Upper Filter Chamber Window -->
+    <rect x="25" y="30" width="270" height="180" rx="16" fill="#0284c7" opacity="0.15" stroke="#38bdf8" stroke-width="2"/>
+    
+    <!-- RO Cylindrical Filter Cartridges Inside -->
+    <!-- Cartridge 1 -->
+    <rect x="45" y="45" width="60" height="150" rx="10" fill="#ffffff" stroke="#94a3b8"/>
+    <rect x="55" y="55" width="40" height="130" rx="6" fill="#0284c7" opacity="0.3"/>
+
+    <!-- Cartridge 2 (UV Lamp) -->
+    <rect x="130" y="45" width="60" height="150" rx="10" fill="#ffffff" stroke="#94a3b8"/>
+    <rect x="140" y="55" width="40" height="130" rx="6" fill="#a855f7" opacity="0.4"/>
+
+    <!-- Cartridge 3 (Post Carbon) -->
+    <rect x="215" y="45" width="60" height="150" rx="10" fill="#ffffff" stroke="#94a3b8"/>
+    <rect x="225" y="55" width="40" height="130" rx="6" fill="#3b82f6" opacity="0.3"/>
+
+    <!-- Lower Pure Water Storage Tank -->
+    <rect x="25" y="230" width="270" height="200" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <!-- Water Level Indicator Bar -->
+    <rect x="145" y="250" width="30" height="160" rx="15" fill="#e2e8f0"/>
+    <rect x="150" y="280" width="20" height="125" rx="10" fill="#38bdf8"/>
+
+    <!-- Water Dispensing Tap -->
+    <rect x="148" y="420" width="24" height="25" rx="4" fill="#64748b"/>
+    <circle cx="160" cy="450" r="4" fill="#0284c7"/>
+  </g>
+</svg>

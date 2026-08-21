@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    
+    <linearGradient id="geyserBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#edf2f7"/>
+    </linearGradient>
+    
+    <linearGradient id="centerPanel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+
+    <linearGradient id="knobGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#0f172a" flood-opacity="0.15"/>
+    </filter>
+    
+    <filter id="innerShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <!-- Clean Background -->
+  <rect width="800" height="600" fill="url(#bgGrad)"/>
+
+  <!-- Water Heater Main Unit Container -->
+  <g filter="url(#shadow)" transform="translate(200, 50)">
+    
+    <!-- Outer White Glossy Appliance Body -->
+    <rect x="0" y="0" width="400" height="440" rx="60" fill="url(#geyserBody)" stroke="#cbd5e1" stroke-width="2"/>
+    
+    <!-- Surface Highlight Curve -->
+    <path d="M 40,20 Q 200,0 360,20" fill="none" stroke="#ffffff" stroke-width="8" opacity="0.8" stroke-linecap="round"/>
+
+    <!-- Central Slate/Gray Control Panel -->
+    <g filter="url(#innerShadow)">
+      <path d="M 130,50 L 270,50 C 290,140 290,260 270,390 L 130,390 C 110,260 110,140 130,50 Z" fill="url(#centerPanel)"/>
+    </g>
+
+    <!-- Brand Name Logo -->
+    <text x="200" y="160" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="900" text-anchor="middle" letter-spacing="3">
+      PHILIPS
+    </text>
+    
+    <!-- Status Indicator LEDs -->
+    <!-- Green Power Light -->
+    <circle cx="165" cy="275" r="7" fill="#22c55e"/>
+    <circle cx="165" cy="275" r="4" fill="#86efac"/>
+
+    <!-- Red Heating Light -->
+    <circle cx="235" cy="275" r="7" fill="#ef4444"/>
+    <circle cx="235" cy="275" r="4" fill="#fca5a5"/>
+
+    <!-- Rotary Temperature Knob Base -->
+    <circle cx="200" cy="320" r="30" fill="#475569"/>
+    <circle cx="200" cy="320" r="26" fill="url(#knobGrad)" stroke="#cbd5e1" stroke-width="2"/>
+    <!-- Knob Pointer / Handle -->
+    <path d="M 194,300 Q 200,290 206,300 L 204,325 L 196,325 Z" fill="#64748b"/>
+    <circle cx="200" cy="320" r="6" fill="#94a3b8"/>
+
+    <!-- Low / High Markings -->
+    <text x="160" y="348" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="9" font-weight="bold">LOW</text>
+    <text x="228" y="348" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="9" font-weight="bold">HIGH</text>
+
+    <!-- Bottom Water Pipe Connectors -->
+    <!-- Cold Water Inlet Pipe Connector (Blue Ring) -->
+    <g transform="translate(140, 440)">
+      <rect x="0" y="0" width="24" height="35" rx="4" fill="#94a3b8"/>
+      <rect x="2" y="3" width="20" height="6" fill="#0284c7"/>
+      <rect x="4" y="35" width="16" height="15" fill="#64748b"/>
+    </g>
+
+    <!-- Hot Water Outlet Pipe Connector (Red Ring) -->
+    <g transform="translate(236, 440)">
+      <rect x="0" y="0" width="24" height="35" rx="4" fill="#94a3b8"/>
+      <rect x="2" y="3" width="20" height="6" fill="#dc2626"/>
+      <rect x="4" y="35" width="16" height="15" fill="#64748b"/>
+    </g>
+
+  </g>
+</svg>

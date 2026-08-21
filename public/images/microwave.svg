@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#0f172a" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+
+  <!-- Microwave Oven -->
+  <g filter="url(#sh)" transform="translate(140, 70)">
+    <!-- Main Metal Cabinet -->
+    <rect x="0" y="0" width="520" height="320" rx="20" fill="url(#steel)" stroke="#94a3b8" stroke-width="2"/>
+
+    <!-- Left Glass Door -->
+    <rect x="25" y="25" width="350" height="270" rx="12" fill="#0f172a"/>
+    <rect x="45" y="45" width="310" height="230" rx="8" fill="#1e293b"/>
+    <!-- Mesh Grille on Door Glass -->
+    <rect x="55" y="55" width="290" height="210" rx="4" fill="#334155" opacity="0.4"/>
+    <!-- Door Vertical Handle -->
+    <rect x="350" y="50" width="12" height="220" rx="6" fill="#e2e8f0" stroke="#94a3b8"/>
+
+    <!-- Right Control Panel -->
+    <rect x="395" y="25" width="100" height="270" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    
+    <!-- Digital Screen -->
+    <rect x="405" y="35" width="80" height="35" rx="6" fill="#0f172a"/>
+    <text x="445" y="58" fill="#38bdf8" font-family="monospace" font-size="16" font-weight="bold" text-anchor="middle">02:30</text>
+
+    <!-- Touch Pad Buttons Grid -->
+    <g fill="#cbd5e1">
+      <rect x="408" y="85" width="22" height="18" rx="4"/>
+      <rect x="434" y="85" width="22" height="18" rx="4"/>
+      <rect x="460" y="85" width="22" height="18" rx="4"/>
+
+      <rect x="408" y="110" width="22" height="18" rx="4"/>
+      <rect x="434" y="110" width="22" height="18" rx="4"/>
+      <rect x="460" y="110" width="22" height="18" rx="4"/>
+
+      <rect x="408" y="135" width="22" height="18" rx="4"/>
+      <rect x="434" y="135" width="22" height="18" rx="4"/>
+      <rect x="460" y="135" width="22" height="18" rx="4"/>
+    </g>
+
+    <!-- Start / Stop Large Buttons -->
+    <rect x="408" y="170" width="74" height="28" rx="6" fill="#2563eb"/>
+    <text x="445" y="188" fill="#ffffff" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle">START</text>
+
+    <rect x="408" y="208" width="74" height="28" rx="6" fill="#ef4444"/>
+    <text x="445" y="226" fill="#ffffff" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle">STOP</text>
+
+    <!-- Bottom Feet -->
+    <rect x="40" y="320" width="30" height="12" rx="3" fill="#334155"/>
+    <rect x="450" y="320" width="30" height="12" rx="3" fill="#334155"/>
+  </g>
+</svg>

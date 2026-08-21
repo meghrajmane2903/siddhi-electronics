@@ -1,0 +1,82 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Admin {
+  id           String   @id @default(uuid())
+  username     String   @unique
+  passwordHash String
+  name         String
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model Customer {
+  id        String    @id @default(uuid())
+  name      String
+  phone     String    @unique
+  address   String
+  bookings  Booking[]
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+}
+
+model Booking {
+  id            String    @id @default(uuid())
+  customerName  String
+  phone         String
+  address       String
+  appliance     String
+  problem       String
+  preferredDate String
+  preferredTime String
+  imageUrl      String?
+  status        String    @default("PENDING")
+  customerId    String?
+  customer      Customer? @relation(fields: [customerId], references: [id])
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+}
+
+model Service {
+  id               String   @id @default(uuid())
+  name             String   @unique
+  slug             String   @unique
+  iconName         String
+  shortDescription String
+  description      String
+  commonProblems   String
+  features         String
+  image            String
+  isActive         Boolean  @default(true)
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+}
+
+model Review {
+  id            String   @id @default(uuid())
+  customerName  String
+  rating        Int
+  text          String
+  applianceName String
+  verified      Boolean  @default(true)
+  date          String
+  createdAt     DateTime @default(now())
+}
+
+model BusinessSettings {
+  id               String   @id @default("1")
+  businessName     String   @default("Siddhi Electronics & Appliance Repair")
+  phone            String   @default("+91 98765 43210")
+  email            String   @default("support@siddhielectronics.com")
+  whatsapp         String   @default("+919876543210")
+  businessHours    String   @default("Mon - Sun: 8:00 AM - 9:00 PM")
+  emergencyContact String   @default("+91 98765 43210")
+  serviceAreas     String   @default("Downtown, North Sector, West Suburbs, Central City, Green Park, Sunrise Enclave")
+  updatedAt        DateTime @updatedAt
+}
